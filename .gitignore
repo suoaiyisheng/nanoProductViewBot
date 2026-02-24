@@ -20,3 +20,6 @@ poetry.lock
 .pytest_cache/
 botpy.log
 tests/
+node_modules/
+desktop/node_modules/
+desktop/dist/
